@@ -4,6 +4,8 @@ Welcome to the CS 5621 Project 2 wiki!
 
 Job descriptions:
 
+_Note: The following table provides suggestions for data to be included in the key/value for each job; exact data format is not described here._
+
 | Job | Task and description | Input | Map Output | Reduce Output |
 |-----|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|---------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------|
 | 1 | Strip input data and identify intersections. The input data is grouped by node id . The reducer receives the node data as well as all of the way entries for each node. If there is more than one way entry for the node, it flags it as an intersection. It replaces each node reference with the node data for future analysis, keeping the node index intact. | Flattened data | Key: (Node ID) - Value: (Node data) OR (Way data, way tags, and node index) | Key: (Way ID, name, and node index) - Value: (Node data, node index, and intersection flag) |
